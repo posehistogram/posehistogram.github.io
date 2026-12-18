@@ -32,18 +32,31 @@
 
         <section class="description">
             <h2>Current Status</h2>
-            <p>
-                In the current stage of the project, we have developed a method for estimating SO(2) revelution and reflection uncertainty in point clouds, and applied it in bin picking. 
-                We are currently working on extending the usage of this method to a modular bin-picking framework that jointly handles both grasping and object pose uncertainties using interchangeable modules.
-            </p>
+            <div style="display: flex; align-items: flex-start; gap: 24px; flex-wrap: wrap;">
+                <p style="flex: 1; min-width: 280px;">
+                    SpyroCloud have now been developed, which is an extension of the SpyroPose method to use point clouds as input data instead of images.
+                    This adds a new modality for pose distribution estimation, and is currently being used in the project. The next step is to develop a combined multimodal framework, and the integration of SE(3) in the bin picking.
+                    <br> <br>
+                    Figure to the right:
+                    <br>
+                    Pose estimation result using the expected pose (top left) compared with the ground truth (top right). Middle left shows the 95\% confidence ellipsoid along with the expected translation and the ground truth. Middle right shows the pose estimate in the point cloud. The bottom shows the Mollweide plot of the rotation uncertainty. The point cloud data provides a very precise pose. As the object rotation is ambiguous, the Mollweide plot shows two crescent distributions.
+                </p>
+                <img src="images/front_figure_sc2.png" alt="Front page illustration" style="max-width: 600px; width: 100%; height: auto; border-radius: 8px;">
+            </div>
         </section>
 
 
 
         <section class="projects">
-            <h2>Research Projects</h2>
-
+            <h2>Publications</h2>
             <div class="project-grid">
+                <a href="https://github.com/fhagelskjaer/spyrocloud" class="project-box">
+                    <h3>SpyroCloud: SE(3) Object Pose Distribution Estimation in Point Clouds </h3>
+                    <p class="project-deliverable">Pose Distribution Estimation</p>
+                    <p class="project-description">
+                        Extended the SpyroPose method to use point clouds as input data instead of images, thus adding a new modality for pose distribution estimation.
+                    </p>
+                </a>
                 <a href="https://opde3d.github.io/" class="project-box">
                     <h3>Object Pose Distribution Estimation for Determining Revolution and Reflection Uncertainty in Point Clouds </h3>
                     <p class="project-deliverable">Pose Distribution Estimation</p>
